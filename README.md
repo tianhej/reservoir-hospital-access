@@ -1,6 +1,6 @@
-# Passenger Ferries and Hospital Access in Rural Reservoir Communities in China
+# Access to Hospital Care by Ferry: What Travel Time Thresholds Miss in China’s Rural Reservoir Communities
 
-Run `python3 reproduce.py` from this directory with Python 3.8 or later. Only the standard library is required. The analysis starts from modelled journeys to general hospitals in 12 reservoir areas in China.
+Run `python3 reproduce.py` from this directory for the primary analysis with Python 3.8 or later. Only the standard library is required. The analysis starts from modelled journeys to general hospitals in 12 reservoir areas in China.
 
 ## Main results
 
@@ -20,3 +20,19 @@ Each of the 38,763 rows in data/journeys.csv.gz represents one inhabited rural g
 Reservoir IDs: 148 Xin’anjiang, 320 Wangying, 573 Tingzikou, 668 Ankang, 671 Liujiaxia, 5466 Dongjiang, 5494 Danjiangkou, 5706 Geheyan, 6072 Shuikou, 6909 Three Gorges, 24684 Lingjintan, 24733 Tankeng.
 
 Source population: WorldPop China 2020, https://hub.worldpop.org/geodata/summary?id=29818. Road network: © OpenStreetMap contributors, https://www.openstreetmap.org/copyright. Rural classification: European Commission Joint Research Centre, https://doi.org/10.2905/A0DF7A6F-49DE-46EA-9BDE-563437A6E2BA.
+
+## Secondary analysis of hospital access by water separation
+
+Run `python3 water_separation.py` for the two panels of Table S1h. The script uses only the standard library. In `data/water_separation.csv.gz`, journey_row indexes journeys.csv.gz from 1. direct_m is the straight-line distance from the cell centre to the nearest site in that area's inventory. water_m is the cumulative length of that line within the mapped reservoir. The primary classification requires more than 0.01 m to exclude point contacts. same_m is road distance to that same site including access links, blank when unavailable. These derived distances use the original local projections and road networks. They are separate from the fastest travel times to any eligible hospital.
+
+For the column order, see S1h Access and S1h Detours in the supplementary workbook. The final column of the first panel divides the proportion benefiting among separated residents by the corresponding proportion among other residents. Undefined ratios are printed as None.
+
+The first panel restricts the comparison to residents over 60 minutes from hospital by road. The second uses all cells with a road distance to the geographically nearest hospital, comparing population-weighted excess road distance within reservoir and direct-distance bands. Only bands containing both groups contribute. Both groups receive the same weights based on the separated population in those bands. These comparisons are descriptive.
+
+Across residents needing over an hour by road, 62.5% were separated by water from the geographically nearest hospital, compared with 96.5% of beneficiaries. The proportions benefiting in the two groups were 3.32% and 0.20%. The unadjusted ratio using unrounded estimates was 16.7 overall and 5.8 excluding Three Gorges. Mean excess road distance to the geographically nearest site differed by 4.5 km after standardisation. The files support recalculation from derived distances. Raw maps, the original routing graph and a GIS overlay pipeline are outside this package.
+
+## Hospitals and documented services
+
+Run `python3 hospital_profiles.py` to summarise Table 1 from `data/hospital_profiles.csv` (Table S3), `data/hospital_sources.csv` (source index) and `data/site_counts.csv` (Table S1f). The script checks that positive service entries have a source. This check does not independently verify web pages. Hospital names are in Chinese to facilitate matching. A single hospital (ID 21) appears in two areas. Count it once overall. Site counts include separate campuses.
+
+The profiles cover hospitals nearest by road distance to at least one inhabited cell. This definition differs from the straight-line definition in Table S1h. Reported beds use different years and definitions, including the proposed count for ID 62. Unconfirmed documentation does not establish that a service was unavailable. The profiles do not determine travel times.

@@ -1,0 +1,71 @@
+ID,Hospital name in inventory,Reservoir area,Reported beds,Bed source year,MRI,Haemodialysis,Stroke centre,Hospital or source scope
+1,永靖县人民医院,Liujiaxia,490,2022,Documented,Documented,Unconfirmed,
+2,临夏县第二人民医院,Liujiaxia,398,2021,Unconfirmed,Unconfirmed,Unconfirmed,Later renamed Linxia County Hospital of Traditional Chinese Medicine.
+3,东乡族自治县人民医院,Liujiaxia,300,2018,Unconfirmed,Documented,Documented,
+4,积石山县人民医院,Liujiaxia,255,Undated,Documented,Documented,Unconfirmed,
+5,临夏市人民医院,Liujiaxia,350,Undated,Documented,Documented,Unconfirmed,
+6,民和县第二人民医院,Liujiaxia,90,Undated,Unconfirmed,Unconfirmed,Unconfirmed,
+7,兰州石化总医院,Liujiaxia,801,Undated,Documented,Documented,Documented,
+8,苍溪县人民医院,Tingzikou,800,Undated,Documented,Documented,Documented,
+9,剑阁县人民医院,Tingzikou,842,Undated,Documented,Documented,Unconfirmed,
+10,广元市昭化区人民医院,Tingzikou,300,Undated,Documented,Documented,Unconfirmed,
+11,丰都县人民医院,Three Gorges,998,2026,Documented,Documented,Documented,2026 hospital profile used in preference to the earlier count.
+12,云阳县人民医院,Three Gorges,1210,2026,Documented,Documented,Documented,
+13,忠县人民医院,Three Gorges,1200,2023,Documented,Documented,Documented,
+14,垫江县人民医院,Three Gorges,1000,Undated,Documented,Documented,Documented,
+15,奉节县人民医院,Three Gorges,1400,Undated,Documented,Documented,Documented,
+16,开州区人民医院,Three Gorges,1800,Undated,Documented,Documented,Documented,
+17,秭归县人民医院,Three Gorges,550,Undated,Documented,Documented,Documented,
+18,巫山县人民医院,Three Gorges,1200,2022,Documented,Documented,Documented,Includes mental health beds.
+19,巴东县人民医院,Three Gorges,627,Undated,Documented,Documented,Documented,
+20,武隆区人民医院,Three Gorges,505,2024,Documented,Documented,Documented,
+21,巴东县第二人民医院,"Three Gorges, Geheyan",320,Undated,Documented,Documented,Unconfirmed,Secondary directory. Bed count requires confirmation.
+22,建始县人民医院,Three Gorges,800,Undated,Documented,Documented,Unconfirmed,
+23,紫阳县人民医院,Ankang,350,2026,Documented,Documented,Unconfirmed,
+24,岚皋县医院,Ankang,350,2024,Documented,Documented,Unconfirmed,
+25,安康市中心医院,Ankang,2540,2024,Documented,Documented,Documented,"Institutional profile. A separate environmental report lists 1,650 beds."
+26,汉滨区第二人民医院,Ankang,398,2024,Documented,Documented,Unconfirmed,
+27,汉滨区第三人民医院,Ankang,497,2024,Unconfirmed,Unconfirmed,Documented,
+28,长阳土家族自治县人民医院,Geheyan,660,Undated,Documented,Documented,Documented,
+29,五峰土家族自治县人民医院,Geheyan,510,2026,Documented,Documented,Unconfirmed,Bed definition unspecified.
+30,宜都市第一人民医院,Geheyan,850,Undated,Documented,Documented,Documented,
+31,桃源县人民医院,Lingjintan,1150,Undated,Documented,Documented,Documented,
+32,湖南省桃源县第三人民医院,Lingjintan,150,2021,Unconfirmed,Unconfirmed,Unconfirmed,Before expansion.
+33,沅陵县第二人民医院,Lingjintan,220,2022,Unconfirmed,Documented,Unconfirmed,
+34,国药汉江医院,Danjiangkou,390,Undated,Documented,Documented,Unconfirmed,
+35,十堰市铁路医院,Danjiangkou,270,Undated,Unconfirmed,Unconfirmed,Unconfirmed,
+36,淅川县人民医院,Danjiangkou,1200,Undated,Documented,Documented,Unconfirmed,
+37,丹江口市第一医院,Danjiangkou,800,Undated,Documented,Documented,Documented,
+38,邓州市人民医院,Danjiangkou,2000,Undated,Documented,Documented,Documented,
+39,内乡县人民医院,Danjiangkou,700,2018,Documented,Unconfirmed,Documented,
+40,老河口市江山医院,Danjiangkou,120,Undated,Unconfirmed,Unconfirmed,Unconfirmed,Jiangshan branch. Alias matched by site.
+41,十堰市郧阳区人民医院,Danjiangkou,700,Undated,Documented,Documented,Documented,
+42,谷城县第二人民医院,Danjiangkou,650,Undated,Documented,Unconfirmed,Unconfirmed,
+43,资兴市第二人民医院,Dongjiang,158,2018,Unconfirmed,Unconfirmed,Unconfirmed,Historical profile.
+44,汝城县人民医院,Dongjiang,600,2025,Documented,Documented,Documented,
+45,宜章县人民医院,Dongjiang,600,Undated,Documented,Unconfirmed,Documented,
+46,资兴市第一人民医院,Dongjiang,650,Undated,Documented,Documented,Documented,
+47,阳新县第二人民医院,Wangying,600,2025,Unconfirmed,Documented,Unconfirmed,Also listed as Longgang Township Health Centre. Scope uncertain.
+48,阳新县人民医院,Wangying,1800,2025,Documented,Documented,Documented,Total across four campuses.
+49,通山县人民医院,Wangying,920,2022,Documented,Documented,Documented,
+50,大冶市第二人民医院,Wangying,120,Undated,Unconfirmed,Unconfirmed,Unconfirmed,
+51,大冶市第三人民医院,Wangying,100,Undated,Unconfirmed,Unconfirmed,Unconfirmed,Undated hospital profile.
+52,咸宁市中心医院,Wangying,1500,2023,Documented,Documented,Documented,
+53,福建省南平市人民医院,Shuikou,550,2020,Documented,Documented,Documented,Listed as a traditional Chinese medicine hospital in provincial records.
+54,闽清县总医院,Shuikou,478,2025,Documented,Documented,Documented,Main hospital. Latest quarter recorded.
+55,福建省南平市第一医院,Shuikou,1610,2025,Documented,Documented,Documented,2025 first quarter.
+56,古田县医院,Shuikou,500,2021,Documented,Documented,Documented,
+57,尤溪县总医院,Shuikou,500,2023,Documented,Documented,Unconfirmed,Original hospital only. Excludes combined group totals.
+58,闽清县六都医院,Shuikou,222,2025,Unconfirmed,Documented,Unconfirmed,Liudu branch.
+59,淳安县第二人民医院,Xin’anjiang,219,Undated,Unconfirmed,Documented,Unconfirmed,
+60,淳安县第一人民医院,Xin’anjiang,760,2026,Documented,Documented,Documented,
+61,建德市第一人民医院,Xin’anjiang,670,Undated,Documented,Documented,Documented,
+62,歙县第二人民医院,Xin’anjiang,100,2024,Unconfirmed,Unconfirmed,Unconfirmed,Proposed registration only. Not confirmed in operation.
+63,建德市第三人民医院,Xin’anjiang,310,Undated,Documented,Documented,Unconfirmed,Later renamed Jiande Hospital of Integrated Chinese and Western Medicine.
+64,桐庐县第二人民医院,Xin’anjiang,184,Undated,Documented,Documented,Documented,Before relocation.
+65,黄山市人民医院,Xin’anjiang,1490,2020,Documented,Documented,Documented,
+66,杭州市临安区第四人民医院,Xin’anjiang,238,Undated,Documented,Documented,Documented,
+67,文成县人民医院,Tankeng,353,Undated,Documented,Documented,Unconfirmed,
+68,景宁畲族自治县人民医院,Tankeng,280,Undated,Documented,Documented,Documented,Recruitment profile. Campus timing uncertain.
+69,云和县人民医院,Tankeng,280,Undated,Documented,Documented,Documented,
+70,青田县人民医院,Tankeng,500,Undated,Documented,Documented,Documented,
